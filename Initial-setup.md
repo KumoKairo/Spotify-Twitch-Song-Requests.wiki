@@ -1,7 +1,10 @@
 ### Connecting to Spotify
 
-What are we doing - creating a "test" app for ourselves that we use to connect to Spotify API. Why can't we use some pre-created app and just connect through it? Because it will require the app author to maintain the whole backend (AKA servers) infrastructure which usually costs money. Test apps can be installed 
-There's a "Client Secret" value that is hidden by default and it should be treated as a password. There's a reason it's hidden by default. We are going to save everything that is required to the Environment Variables. It's a relatively easy, but safe way to store private information like secrets or tokens
+What are we doing - creating a "test" app for ourselves that we use to connect to Spotify API. 
+
+Why can't we use some pre-created app and just connect through it? Because it will require the app author to maintain the whole backend (AKA servers) infrastructure which usually costs money.
+
+There's a "Client Secret" value that is hidden by default and it should be treated as a password. We are going to save everything that is required to the Environment Variables. It's a relatively easy, but safe way to store private information like secrets or tokens
 
 1. Go to Spotify for Developers https://developer.spotify.com/dashboard/ , Login and accept the terms of the agreement (this app fully complies with the agreement, but be sure to double check the papers before you accept it).
 2. Click "CREATE AN APP"
