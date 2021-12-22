@@ -62,9 +62,10 @@ You're done with Spotify connection.
 You can choose to either create a separate account for your songrequest bot, or connect with your main account. Check official Twitch guides to get more info https://dev.twitch.tv/docs/irc
 
 1. Whatever you do, go with that user (as yourself, or as a separate account) to the helpful token generation page https://twitchapps.com/tmi/ , click Connect and leave the page open
-2. Create a new environment variable (check previous section on the steps)
+2. Create a new environment variable (check previous SPOTIFY section for the steps)
 3. For "Variable name:" type `TWITCH_OAUTH_TOKEN`
 4. For "Variable value:" copy generated token from step 1
+[[images/twitch_001_token.PNG]]
 
 Now close everything and log out of Windows to make sure new Environment Variables work (they should work right away, but better to make sure)
 
@@ -72,9 +73,27 @@ Log back in
 
 ### Final app setup and running
 
-1. Download the latest release from the releases page https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/releases/ (the file with numbers, not the Sources) and unzip it somewhere
-2. Open `spotipack_config.yaml` file with a Notepad
-3. Replace `user_name` with the name of the user you are connecting as
-4. Replace `channel_name` with the name of the channel this bot will run
-5. Click the "run.cmd" file to run the app automatically. Windows will most likely show a message with "developer not identified", so either say "I want to run this anyway", or just run the app manually using the Command Prompt program (the file only has one line `node/node.exe index.js` that has to be run from that `dist` folder you have unzipped earlier)
-6. If previous steps with environment variables were completed correctly, you will see a browser page open up automatically. First time you do this, it will show Spotify connection page where you decide to grant access to your app. Click allow. It will redirect to the plaintext page saying "Tokens refreshed successfully. You can close this tab". So you can go ahead and close this tab. The tab will open every time you run your app. But you will only have to connect and grant access only once. If the plaintext page says that something went wrong, you are most likely messed up the step with Environment Variables
+* Download the **latest** release from the releases page https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/releases/ (the file with numbers, not the Sources) and unzip it somewhere
+
+[[images/app_001_download.PNG]]
+
+* Open `spotipack_config.yaml` file with a Notepad or any other text editor (you can enable YAML syntax highlighting by opening it in some programming environment like Notepad++ or VSCode)
+
+[[images/app_002_settings.PNG]]
+
+* Replace `user_name` with the name of the user you are connecting as
+* Replace `channel_name` with the name of the channel this bot will run
+* Open Command Prompt app by searching for "term" in the Windows search menu
+
+[[images/app_004_term.PNG]]
+
+* Drag the *run.cmd* file into the Command Prompt
+
+[[images/app_005_run_cmd.PNG]]
+
+* Press Enter. New command prompt window will open and you will see a web page with connection info. Click AGREE - this will send all of the required Spotify tokens to the app
+
+[[images/app_006_connect.PNG]]
+[[images/app_007_connect_success.PNG]]
+
+* Leave the Command Prompt window open - this is THE app that is running and handling everything. To close it either close the Command Prompt window or press Ctrl+C. To run it again, drag the *run.cmd* file into it again and press Enter.
