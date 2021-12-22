@@ -4,26 +4,37 @@ What are we doing - creating a "test" app for ourselves that we use to connect t
 
 Why can't we use some pre-created app and just connect through it? Because it will require the app author to maintain the whole backend (AKA servers) infrastructure which usually costs money.
 
-There's a "Client Secret" value that is hidden by default and it should be treated as a password. We are going to save everything that is required to the Environment Variables. It's a relatively easy, but safe way to store private information like secrets or tokens
+There's a "Client Secret" value that is hidden by default and it should be treated as a password. We are going to save everything that is required to the Environment Variables. It's a relatively easy but safe way to store private information like secrets, passwords or tokens
 
-1. Go to Spotify for Developers https://developer.spotify.com/dashboard/ , Login and accept the terms of the agreement (this app fully complies with the agreement, but be sure to double check the papers before you accept it).
-2. Click "CREATE AN APP"
-3. Type any name and description, double check the agreements one more time
-4. Click "CREATE"
-5. You will be redirected to the APP page. You will need two things from that page, so keep it open for now
-6. Press "WIN" button on your keyboard, or click the "Start" menu manually
-7. Start typing "env", and the first thing that comes up in the search will be "Edit the system environment variables". Press Enter to open that
-8. Click "Environment Variables..." button
-9. On "User variables for ..." tab, click "New..." button
-10. For "Variable name:" type `SPOTIFY_CLIENT_ID`
-11. For "Variable value:" copy "Client ID" value from the Dashboard
-12. Press OK and you will be redirected back to "Environment Variables" window
-13. Repeat step 9 to create a new Environment variable
-14. For "Variable name:" type `SPOTIFY_CLIENT_SECRET`
-15. For "Variable value:" press "SHOW CLIENT SECRET" on the Dashboard and copy the shown value
-16. Press OK
-17. Now let's go back to Spotify app dashboard. Click EDIT and scroll to "Redirect URIs".
-18. Type `http://localhost:8888/callback` and click ADD button
+* Go to Spotify for Developers https://developer.spotify.com/dashboard/, Login and accept the terms of the agreement (this app fully complies with the agreement, but be sure to double check the papers before you accept it).
+[[images/spotify_001_login.PNG]]
+* Click "CREATE AN APP"
+[[images/spotify_002_create.PNG]]
+* Type any name and description, double check the agreements one more time and click CREATE
+[[images/spotify_003_create.PNG]]
+* You will be redirected to the APP page. You will need two things from that page, so keep it open for now
+[[images/spotify_003_01_id_secret.PNG]]
+* Press "WIN" button on your keyboard, or click the "Start" menu manually
+* Start typing "env", and the first thing that comes up in the search will be "Edit the system environment variables". Press Enter to open that
+[[images/spotify_004_env.PNG]]
+* Click "Environment Variables..." button
+[[images/spotify_005_env.PNG]]
+* On "User variables for ..." tab, click "New..." button
+[[images/spotify_006_env.PNG]]
+* For "Variable name:" type `SPOTIFY_CLIENT_ID`
+* For "Variable value:" copy "Client ID" value from the Spotify App Dashboard
+[[images/spotify_007_env_clientid.PNG]]
+* Press OK and you will be redirected back to "Environment Variables" window
+* Repeat step 9 to create a new Environment variable
+* For "Variable name:" type `SPOTIFY_CLIENT_SECRET`
+* For "Variable value:" press "SHOW CLIENT SECRET" on the Dashboard and copy the shown value
+[[images/spotify_008_env_clientsecret.PNG]]
+[[images/spotify_009_env_clientsecret.PNG]]
+* Press OK. You should have both variables as your User variables for USERNAME
+[[images/spotify_009_env_clientsecret.PNG]]
+* Now let's go back to Spotify app dashboard. Click EDIT SETTINGS and scroll to "Redirect URIs".
+* Type `http://localhost:8888/callback` and click ADD button
+[[images/spotify_011_redirect.PNG]]
 You're done with Spotify connection. 
 
 ### Connecting Twitch
