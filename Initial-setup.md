@@ -7,34 +7,55 @@ Why can't we use some pre-created app and just connect through it? Because it wi
 There's a "Client Secret" value that is hidden by default and it should be treated as a password. We are going to save everything that is required to the Environment Variables. It's a relatively easy but safe way to store private information like secrets, passwords or tokens
 
 * Go to Spotify for Developers https://developer.spotify.com/dashboard/, Login and accept the terms of the agreement (this app fully complies with the agreement, but be sure to double check the papers before you accept it).
+
 [[images/spotify_001_login.PNG]]
+
 * Click "CREATE AN APP"
+
 [[images/spotify_002_create.PNG]]
+
 * Type any name and description, double check the agreements one more time and click CREATE
+
 [[images/spotify_003_create.PNG]]
+
 * You will be redirected to the APP page. You will need two things from that page, so keep it open for now
+
 [[images/spotify_003_01_id_secret.PNG]]
+
 * Press "WIN" button on your keyboard, or click the "Start" menu manually
 * Start typing "env", and the first thing that comes up in the search will be "Edit the system environment variables". Press Enter to open that
+
 [[images/spotify_004_env.PNG]]
+
 * Click "Environment Variables..." button
+
 [[images/spotify_005_env.PNG]]
+
 * On "User variables for ..." tab, click "New..." button
+
 [[images/spotify_006_env.PNG]]
+
 * For "Variable name:" type `SPOTIFY_CLIENT_ID`
 * For "Variable value:" copy "Client ID" value from the Spotify App Dashboard
+
 [[images/spotify_007_env_clientid.PNG]]
+
 * Press OK and you will be redirected back to "Environment Variables" window
 * Repeat step 9 to create a new Environment variable
 * For "Variable name:" type `SPOTIFY_CLIENT_SECRET`
 * For "Variable value:" press "SHOW CLIENT SECRET" on the Dashboard and copy the shown value
+
 [[images/spotify_008_env_clientsecret.PNG]]
 [[images/spotify_009_env_clientsecret.PNG]]
 * Press OK. You should have both variables as your User variables for USERNAME
+
 [[images/spotify_009_env_clientsecret.PNG]]
+
 * Now let's go back to Spotify app dashboard. Click EDIT SETTINGS and scroll to "Redirect URIs".
 * Type `http://localhost:8888/callback` and click ADD button
+
 [[images/spotify_011_redirect.PNG]]
+
 You're done with Spotify connection. 
 
 ### Connecting Twitch
