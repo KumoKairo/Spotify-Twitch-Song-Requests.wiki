@@ -46,7 +46,7 @@ There's a "Client Secret" value that is hidden by default and it should be treat
 * For "Variable value:" press "SHOW CLIENT SECRET" on the Dashboard and copy the shown value
 
 [[images/spotify_008_env_clientsecret.PNG]]
-[[images/spotify_009_env_clientsecret.PNG]]
+
 * Press OK. You should have both variables as your User variables for USERNAME
 
 [[images/spotify_009_env_clientsecret.PNG]]
