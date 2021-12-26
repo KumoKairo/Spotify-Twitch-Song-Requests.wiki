@@ -83,6 +83,9 @@ Log back in
 
 * Replace `user_name` with the name of the user you are connecting as
 * Replace `channel_name` with the name of the channel this bot will run
+
+[[images/app_003_settings.PNG]]
+
 * Open Command Prompt app by searching for "term" in the Windows search menu
 
 [[images/app_004_term.PNG]]
@@ -97,3 +100,33 @@ Log back in
 [[images/app_007_connect_success.PNG]]
 
 * Leave the Command Prompt window open - this is THE app that is running and handling everything. To close it either close the Command Prompt window or press Ctrl+C. To run it again, drag the *run.cmd* file into it again and press Enter.
+
+* At this point, app is setup to be used by `!songrequest` command. There's one more step you need to do before setting it up as a Channel Points redemption
+
+### Channel points redemption
+
+* First, set `logs` setting in the `spotipack_config.yaml` to `TRUE` and **RESTART** the app
+
+* Go to your channel settings and add a Song Request redemption with any name and description.
+
+* Go to your channel and redeem that redemption
+
+[[images/app_008_redemption_chat.PNG]]
+
+* You will see a message with `Reward ID: xxx-xxx-xxx-xxx` in the app console. Copy that ID without spaces. Yours will be different from the screenshot
+
+[[images/app_009_reward_id.PNG]]
+
+* Paste it into the `custom_reward_id` field of the `spotipack_config.yaml` file
+
+* Change `usage_type` to `channel_points`
+
+[[images/app_010_settings_points.PNG]]
+
+* Save and **RESTART** the app
+
+* You are done
+
+### `!song` command
+
+This app also comes with a `!song` command that displays currently playing song. It's enabled by default, but you can disable it by setting `use_song_command` settings to `FALSE` and **RESTARTING** the app
