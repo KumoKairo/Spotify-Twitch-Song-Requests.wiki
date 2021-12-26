@@ -76,7 +76,9 @@ Log back in
 
 #### A few notes on connections
 Being live doesn't matter - you can access your channel's chat even while not being live. 
-Spotify app variant doesn't matter - it can run in a browser, as a standalone app or if it's even running on a separate machine / phone / whatever.
+
+Spotify app variant doesn't matter - it can run in a browser, as a standalone app or can even be running on a separate machine / phone / whatever.
+
 Requests are added to the Spotify Queue and handled on Spotify's end. It has the same functionality as if you would add a song to the Queue yourself.
 
 * Download the **latest** release from the releases page https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/releases/ (the file with numbers, not the Sources) and unzip it somewhere
