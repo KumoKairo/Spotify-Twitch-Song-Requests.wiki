@@ -59,6 +59,7 @@ There's a "Client Secret" value that is hidden by default and it should be treat
 You're done with Spotify connection. 
 
 ### Connecting Twitch
+
 You can choose to either create a separate account for your songrequest bot, or connect with your main account. Check official Twitch guides to get more info https://dev.twitch.tv/docs/irc
 
 1. Whatever you do, go with that user (as yourself, or as a separate account) to the helpful token generation page https://twitchapps.com/tmi/ , click Connect and leave the page open
@@ -72,6 +73,11 @@ Now close everything and log out of Windows to make sure new Environment Variabl
 Log back in
 
 ### Final app setup and running
+
+#### A few notes on connections
+Being live doesn't matter - you can access your channel's chat even while not being live. 
+Spotify app variant doesn't matter - it can run in a browser, as a standalone app or if it's even running on a separate machine / phone / whatever.
+Requests are added to the Spotify Queue and handled on Spotify's end. It has the same functionality as if you would add a song to the Queue yourself.
 
 * Download the **latest** release from the releases page https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/releases/ (the file with numbers, not the Sources) and unzip it somewhere
 
