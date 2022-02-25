@@ -135,6 +135,14 @@ Requests are added to the Spotify Queue and handled on Spotify's end. It has the
 
 * You are done
 
+**CHANNEL POINT REDEMPTION SUPPORTS SONG NAMES INSTEAD OF URLS**. That is, if a user posts a song name in the Song Request reward window, app will try to search for it on Spotify and will pick the first result, if it's available. URLs work too.
+
+### Bits
+
+You can set `usage_type` to `bits` and set appropriate amount of bits required to trigger a song request by changing `minimum_requred_bits` value (which is 1 by default). Song request will work for **any** value that is greater than or equal to that value.
+
+If a user cheers with a spotify Share URL somewhere in the message, app will try to add it to the queue. Any other words or emotes are ignored. Song will be added as long as there's a Share URL somewhere in the Cheer message
+
 ### `!song` command
 
 This app also comes with a `!song` command that displays currently playing song. It's enabled by default, but you can disable it by setting `use_song_command` settings to `FALSE` and **RESTARTING** the app
