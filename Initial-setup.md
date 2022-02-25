@@ -135,7 +135,9 @@ Requests are added to the Spotify Queue and handled on Spotify's end. It has the
 
 * You are done
 
-**CHANNEL POINT REDEMPTION SUPPORTS SONG NAMES INSTEAD OF URLS**. That is, if a user posts a song name in the Song Request reward window, app will try to search for it on Spotify and will pick the first result, if it's available. URLs work too.
+#### CHANNEL POINT REDEMPTION SUPPORTS SONG NAMES ALONG WITH URLS. 
+
+That is, if a user posts a song name in the Song Request reward window, app will try to search for it on Spotify and will pick the first result, if it's available. URLs work too.
 
 ### Bits
 
