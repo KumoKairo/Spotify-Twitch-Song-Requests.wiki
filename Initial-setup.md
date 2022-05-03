@@ -80,6 +80,7 @@ To add automatic refunds, you will need to go through some additional steps.
         For "Variable value:" copy the generated token
      2) For "Variable name:" type "TWITCH_CLIENT_ID"
         For "Variable value:" copy the client id from the Twitch app page.
+[[https://user-images.githubusercontent.com/21132799/166484156-75be1f33-f464-467e-ba62-4bb7cf2ede0f.png]]
 [[https://user-images.githubusercontent.com/21132799/166483734-88894ede-8bdb-49d1-be37-e2fd61762691.png]]
 
 Now close everything and log out of Windows to make sure new Environment Variables work (they should work right away, but better to make sure)
