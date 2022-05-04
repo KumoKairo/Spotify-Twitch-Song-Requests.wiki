@@ -68,7 +68,7 @@ You can choose to either create a separate account for your songrequest bot, or 
 4. For "Variable value:" copy generated token from step 1
 [[images/twitch_001_token.PNG]]
 
-### Adding automatic refunds
+### Adding automatic refunds **(OPTIONAL)**
 
 To add automatic refunds, you will need to go through some additional steps.
 1. Go to https://dev.twitch.tv/console/apps as the broadcasters account.
