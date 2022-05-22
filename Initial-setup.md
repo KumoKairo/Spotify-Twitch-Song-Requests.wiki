@@ -71,11 +71,12 @@ You can choose to either create a separate account for your songrequest bot, or 
 ### Adding automatic refunds **(OPTIONAL)**
 
 To add automatic refunds, you will need to go through some additional steps.
-1. Go to https://dev.twitch.tv/console/apps as the broadcasters account.
-2. Register a new application, give it a name and set the callback URL to https://twitchapps.com/tokengen/. Leave the page open.
-3. Copy the client id and go to https://twitchapps.com/tokengen/
-4. Paste the client id in and set the scopes to channel:manage:redemptions
-5. Create 2 new environment variables.
+1. Delete the currently existing reward - the bot will generate a new one. You can edit the details of this later.
+2. Go to https://dev.twitch.tv/console/apps as the broadcasters account.
+3. Register a new application, give it a name and set the callback URL to https://twitchapps.com/tokengen/. Leave the page open.
+4. Copy the client id and go to https://twitchapps.com/tokengen/
+5. Paste the client id in and set the scopes to channel:manage:redemptions
+6. Create 2 new environment variables.
      1) For "Variable name:" type "TWITCH_OAUTH_TOKEN_REFUNDS"
         For "Variable value:" copy the generated token
      2) For "Variable name:" type "TWITCH_CLIENT_ID"
