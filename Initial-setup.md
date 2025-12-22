@@ -67,7 +67,7 @@ You can choose to either create a separate account for your songrequest bot, or 
 1. Whatever you do, go with that user (as yourself, or as a separate account) to the helpful token generation page https://twitchtokengenerator.com/ , generate your tokens and leave the page open
 2. Create a new environment variable (check previous SPOTIFY section for the steps)
 3. For "Variable name:" type `TWITCH_OAUTH_TOKEN`
-4. For "Variable value:" copy generated token from step 1
+4. For "Variable value:" copy generated ACCESS TOKEN from step 1
 [[images/twitch_001_token.PNG]]
 
 ### Adding automatic refunds **(OPTIONAL)**
