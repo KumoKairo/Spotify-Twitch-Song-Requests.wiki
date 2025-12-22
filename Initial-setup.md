@@ -13,7 +13,7 @@ There's a "Client Secret" value that is hidden by default and it should be treat
 ![image](https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/assets/2943071/29545029-4566-433d-9191-6d9adf349321)
 
 * Type any name and description
-* For redirect URI type `http://localhost:8888/callback`
+* For redirect URI type `http://120.0.0.1:8888/callback`
 * Check "Web API" option
 * Double-check the Terms of Service and accept if you do
 * Click "Save" button
@@ -54,7 +54,7 @@ There's a "Client Secret" value that is hidden by default and it should be treat
 
 [[images/spotify_009_env_clientsecret.PNG]]
 
-* Double check that Redirect URIs have the required value of `http://localhost:8888/callback`
+* Double check that Redirect URIs have the required value of `http://127.0.0.1:8888/callback`
 
 ![image](https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/assets/2943071/01f07950-2aa5-44f7-ad6a-2a24b875de23)
 
